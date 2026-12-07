@@ -1,6 +1,6 @@
 # Presentación en Gamma
 
-- **Enlace público de Gamma:**
+- **Enlace público de Gamma:** **https://gamma.app/docs/Analisis-de-Ruta-y-Costos-de-Exportacion-jo3ucb05vvf0503**
 
 ## Estructura obligatoria (6 láminas)
 1. Portada (módulo, nombre, tecnicatura)
